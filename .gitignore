@@ -11,7 +11,6 @@ node_modules/
 
 # Misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -34,7 +33,6 @@ pids
 .eslintcache
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -47,3 +45,8 @@ ehthumbs.db
 # Temporary folders
 tmp/
 temp/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
